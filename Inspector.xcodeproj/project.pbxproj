@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CBDB7CDC2E4AFFAA0008D578 /* Algorithms in Frameworks */ = {isa = PBXBuildFile; productRef = CBDB7CDB2E4AFFAA0008D578 /* Algorithms */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		CBDB7CB42E4ADDA20008D578 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CBDB7CDC2E4AFFAA0008D578 /* Algorithms in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 				CBDB7CA42E4ADDA10008D578 /* Inspector */,
 				CBDB7CB62E4ADDA20008D578 /* InspectorTests */,
 				CBDB7CC02E4ADDA20008D578 /* InspectorUITests */,
+				CBDB7CDA2E4AFFAA0008D578 /* Frameworks */,
 				CBDB7CA32E4ADDA10008D578 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +96,13 @@
 				CBDB7CBD2E4ADDA20008D578 /* InspectorUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		CBDB7CDA2E4AFFAA0008D578 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +125,7 @@
 			);
 			name = Inspector;
 			packageProductDependencies = (
+				CBDB7CDB2E4AFFAA0008D578 /* Algorithms */,
 			);
 			productName = Inspector;
 			productReference = CBDB7CA22E4ADDA10008D578 /* Inspector.app */;
@@ -195,6 +209,9 @@
 			);
 			mainGroup = CBDB7C992E4ADDA10008D578;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CBDB7CD92E4AFF370008D578 /* XCRemoteSwiftPackageReference "swift-algorithms" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = CBDB7CA32E4ADDA10008D578 /* Products */;
 			projectDirPath = "";
@@ -397,6 +414,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Inspector/Preview Content\"";
+				DEVELOPMENT_TEAM = Q3939268ZJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -422,6 +440,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Inspector/Preview Content\"";
+				DEVELOPMENT_TEAM = Q3939268ZJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -541,6 +560,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CBDB7CD92E4AFF370008D578 /* XCRemoteSwiftPackageReference "swift-algorithms" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-algorithms.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CBDB7CDB2E4AFFAA0008D578 /* Algorithms */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CBDB7CD92E4AFF370008D578 /* XCRemoteSwiftPackageReference "swift-algorithms" */;
+			productName = Algorithms;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = CBDB7C9A2E4ADDA10008D578 /* Project object */;
 }

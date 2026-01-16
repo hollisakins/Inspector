@@ -1,0 +1,16 @@
+# Xcode user data
+xcuserdata/
+*.xcuserdatad/
+
+# Build products
+build/
+DerivedData/
+
+# macOS
+.DS_Store
+
+# Data files
+*.csv
+
+# Dependency checkouts
+.swiftpm/
